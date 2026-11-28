@@ -13,7 +13,7 @@ rather than one long scrolling page.
 | Camps | `camps.html` | What happens at an Exploration camp, a day's timetable, the next camp, waitlist |
 | Events | `events.html` | Carnivals / clinics / competitions offered as a service, the all-in-one suite, our work, Trusted by, event enquiry |
 | Performance Lab | `lab.html` | Dark performance-led page covering the Move / Build / Perform method, weekly schedule, and Kovan location |
-| About | `about.html` | Definition + tagline, founder write-up, coaching team (each coach opens a popup profile), press features, and the 5 pillars |
+| About | `about.html` | Definition + tagline, founder write-up, coaching team (each coach opens a popup profile), and press features |
 | News | `news.html` | Articles, filterable by category, newsletter signup |
 | SG Badminton Hub | `hub.html` | International World Tour/news and local Play, Shop, and Compete guides |
 | Courts | `courts.html` | Dedicated Singapore badminton-court directory with operator-specific booking guidance |
@@ -44,9 +44,6 @@ node tools/build-coaches.js
 **The Home hero** is intentionally a static dark brand cover. The earlier photo slideshow was
 retired in a later client-directed Home redesign; its content routes are the equal-width
 Classes and Events buttons.
-
-**The What We Do tiles** (Home + About) take their photo, crop focus and hover
-line from `PILLARS` in `assets/js/pages.js` — one line per pillar.
 
 **The Performance Lab images** in `assets/img/lab/` are owner-supplied preview
 artwork and facility photography. The `move.jpg`, `build.jpg`, and `perform.jpg`
