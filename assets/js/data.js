@@ -106,6 +106,20 @@
       achievements: ['Over 25 years of coaching experience', "Led Singapore Chinese Girls' School to multiple National School Games titles", 'Coached at Rosyth, Montfort Secondary, and Presbyterian High']
     },
     {
+      slug: 'uzair', name: 'Uzair', photo: 'assets/img/coaches/uzair.jpg',
+      role: 'Senior Coach', cert: 'BWF Level 1', group: 'team',
+      certifications: [{ name: 'BWF Level 1', href: 'https://development.bwfbadminton.com/coaches/level-1' }],
+      coaching: ['Exploration', 'Essentials'], languages: ['English', 'Malay'],
+      shortBio: 'Uzair is a Senior Coach at Élever Badminton, bringing over 20 years of coaching experience as a BWF Level 1 Certified Coach.',
+      bio: [
+        'Uzair is a Senior Coach at Élever Badminton, bringing over 20 years of coaching experience as a BWF Level 1 Certified Coach.',
+        'A competitive player for more than 15 years, Uzair is a champion and podium finisher in multiple local tournaments, and has competed internationally at the Morning Cup in Taiwan, in Newcastle, Australia and across Malaysia. Over the past two decades, he has worked extensively with adult recreational and competitive players - giving him a deep understanding of how grown-up learners improve fast.',
+        'Uzair’s coaching philosophy is simple: train with purpose, not repetition. Application-based and results-oriented, he focuses on practical improvements that players can feel in their very next match - building smarter players through tactical awareness, mental resilience, and efficient movement, with a constant eye on sustainable progress and injury prevention. Patient, approachable, and relatable, he is known for explaining the why behind every drill, encouraging players to think and decide for themselves on court.',
+        'To his students, Uzair is more than a coach - he is a mentor both on and off the court. Sharing Élever Badminton’s belief that quality coaching is for every player, whatever their age or stage, he is dedicated to helping adults improve with confidence and rediscover the joy of the game.'
+      ],
+      achievements: ['Over 20 years of coaching experience', 'More than 15 years as a competitive player', 'Champion and podium finisher in multiple local tournaments', 'International competition experience in Taiwan, Australia, and Malaysia']
+    },
+    {
       slug: 'torance-jng', name: 'Torance Jng', photo: 'assets/img/coaches/torance-jng.jpg',
       role: 'Development Coach', cert: 'BWF Level 1', group: 'team',
       certifications: [{ name: 'BWF Level 1', href: 'https://development.bwfbadminton.com/coaches/level-1' }],
@@ -174,20 +188,6 @@
         'One piece of feedback that he gets is that he shows visible improvement in every student he teaches. Deeply aligned with Élever Badminton’s mission of holistic development, he is committed to refining raw talent into confident, capable players who love the game.'
       ],
       achievements: ['Five years of coaching experience across schools, academies, and clubs', 'Prepared school teams for the National School Games', 'Trained national deaf players with the Singapore Deaf Sports Association for the 2022 ASEAN Games']
-    },
-    {
-      slug: 'uzair', name: 'Uzair', photo: 'assets/img/coaches/uzair.jpg',
-      role: 'Development Coach', cert: 'BWF Level 1', group: 'team',
-      certifications: [{ name: 'BWF Level 1', href: 'https://development.bwfbadminton.com/coaches/level-1' }],
-      coaching: ['Exploration', 'Essentials'], languages: ['English', 'Malay'],
-      shortBio: 'Uzair is a Development Coach at Élever Badminton, bringing over 20 years of coaching experience as a BWF Level 1 Certified Coach.',
-      bio: [
-        'Uzair is a Development Coach at Élever Badminton, bringing over 20 years of coaching experience as a BWF Level 1 Certified Coach.',
-        'A competitive player for more than 15 years, Uzair is a champion and podium finisher in multiple local tournaments, and has competed internationally at the Morning Cup in Taiwan, in Newcastle, Australia and across Malaysia. Over the past two decades, he has worked extensively with adult recreational and competitive players - giving him a deep understanding of how grown-up learners improve fast.',
-        'Uzair’s coaching philosophy is simple: train with purpose, not repetition. Application-based and results-oriented, he focuses on practical improvements that players can feel in their very next match - building smarter players through tactical awareness, mental resilience, and efficient movement, with a constant eye on sustainable progress and injury prevention. Patient, approachable, and relatable, he is known for explaining the why behind every drill, encouraging players to think and decide for themselves on court.',
-        'To his students, Uzair is more than a coach - he is a mentor both on and off the court. Sharing Élever Badminton’s belief that quality coaching is for every player, whatever their age or stage, he is dedicated to helping adults improve with confidence and rediscover the joy of the game.'
-      ],
-      achievements: ['Over 20 years of coaching experience', 'More than 15 years as a competitive player', 'Champion and podium finisher in multiple local tournaments', 'International competition experience in Taiwan, Australia, and Malaysia']
     },
     {
       slug: 'elsa-lai', name: 'Elsa Lai', photo: 'assets/img/coaches/elsa-lai.jpg',
@@ -314,18 +314,17 @@
 
   /* ---------------------------------------------------------------
      REGULAR CLASS SCHEDULE
-     level: 'Essentials' | 'Emergence'
+     level: 'Essentials' | 'Emergence' | 'Adults'
      status: 'Available' when a class has slots
      --------------------------------------------------------------- */
   var CLASSES = [
     { venueId: 'sbhaljunied', venue: 'Singapore Badminton Hall', area: 'Aljunied', region: 'East', addr: '1 Lorong 23 Geylang, S388352', mrt: 'Aljunied', lat: 1.313938, lng: 103.880708, book: 'https://wa.me/6589214221', sessions: [ { day: 'Friday', time: '16:00 - 18:00', level: 'Essentials' } ] },
-    { venueId: 'sbstadium', venue: 'Singapore Badminton Stadium', area: 'Aljunied', region: 'East', addr: '100 Guillemard Road, S399718', mrt: 'Aljunied', lat: 1.309908, lng: 103.881842, book: 'https://wa.me/6589214221', sessions: [ { day: 'Saturday', time: '12:00 - 14:00', level: 'Emergence' }, { day: 'Saturday', time: '16:00 - 18:00', level: 'Essentials' }, { day: 'Sunday', time: '09:00 - 11:00', level: 'Essentials' }, { day: 'Sunday', time: '11:00 - 13:00', level: 'Essentials' } ] },
-    { venueId: 'scgs', venue: 'Singapore Chinese Girls’ School', area: 'Novena', region: 'Central', addr: '190 Dunearn Road, S309437', mrt: 'Novena', lat: 1.320634, lng: 103.828165, book: 'https://wa.me/6589214221', sessions: [ { day: 'Sunday', time: '15:00 - 17:00', level: 'Essentials' } ] },
+    { venueId: 'sbstadium', venue: 'Singapore Badminton Stadium', area: 'Aljunied', region: 'East', addr: '100 Guillemard Road, S399718', mrt: 'Aljunied', lat: 1.309908, lng: 103.881842, book: 'https://wa.me/6589214221', sessions: [ { day: 'Monday', time: '20:00 - 22:00', level: 'Adults' }, { day: 'Saturday', time: '14:00 - 16:00', level: 'Adults' }, { day: 'Saturday', time: '16:00 - 18:00', level: 'Essentials' }, { day: 'Sunday', time: '09:00 - 11:00', level: 'Essentials' }, { day: 'Sunday', time: '11:00 - 13:00', level: 'Essentials' } ] },
+    { venueId: 'scgs', venue: 'Singapore Chinese Girls’ School', area: 'Novena', region: 'Central', addr: '190 Dunearn Road, S309437', mrt: 'Novena', lat: 1.320634, lng: 103.828165, book: 'https://wa.me/6589214221', sessions: [ { day: 'Tuesday', time: '20:00 - 22:00', level: 'Adults' }, { day: 'Sunday', time: '15:00 - 17:00', level: 'Essentials' } ] },
     { venueId: 'sbhexpo', venue: 'SBH East Coast @ Expo', area: 'Expo', region: 'East', addr: 'Singapore Expo, 1 Expo Drive, S486150', mrt: 'Expo', lat: 1.334402, lng: 103.96036, book: 'https://wa.me/6589214221', sessions: [ { day: 'Saturday', time: '10:00 - 12:00', level: 'Essentials' }, { day: 'Saturday', time: '15:00 - 17:00', level: 'Essentials' }, { day: 'Sunday', time: '14:00 - 16:00', level: 'Essentials' }, { day: 'Sunday', time: '15:00 - 17:00', level: 'Emergence' } ] },
     { venueId: 'wyse', venue: 'Wyse Active Hub', area: 'Jurong', region: 'West', addr: '1 Venture Avenue, #03-01 Perennial Business City, S608521', mrt: 'Jurong East', lat: 1.331865, lng: 103.744882, book: 'https://wa.me/6589214221', sessions: [ { day: 'Saturday', time: '15:00 - 17:00', level: 'Essentials' }, { day: 'Sunday', time: '09:00 - 11:00', level: 'Emergence' } ] },
     { venueId: 'fernvale', venue: 'Fernvale Village', area: 'Sengkang', region: 'North-East', addr: '61 Fernvale Link, S799956', mrt: 'Layar LRT', lat: 1.396193, lng: 103.878618, book: 'https://wa.me/6589214221', sessions: [ { day: 'Tuesday', time: '16:00 - 18:00', level: 'Essentials' }, { day: 'Thursday', time: '16:00 - 18:00', level: 'Essentials' }, { day: 'Saturday', time: '10:00 - 12:00', level: 'Essentials' }, { day: 'Saturday', time: '13:00 - 15:00', level: 'Essentials' }, { day: 'Saturday', time: '15:00 - 17:00', level: 'Essentials' }, { day: 'Saturday', time: '15:00 - 18:00', level: 'Emergence' }, { day: 'Sunday', time: '11:00 - 13:00', level: 'Essentials' }, { day: 'Sunday', time: '13:00 - 15:00', level: 'Essentials' } ] },
     { venueId: 'cantonment-primary', venue: 'Cantonment Primary School', area: 'Cantonment', region: 'Central', addr: '1 Cantonment Close, S088256', mrt: 'Cantonment', lat: 1.275473, lng: 103.839963, book: 'https://wa.me/6589214221', sessions: [ { day: 'Sunday', time: '09:00 - 11:00', level: 'Essentials' } ] },
-    { venueId: 'choa-chu-kang-sport-hall', venue: 'Choa Chu Kang Sport Hall', area: 'Choa Chu Kang', region: 'West', addr: '1 Choa Chu Kang Street 53, S689236', mrt: 'Choa Chu Kang', lat: 1.391068, lng: 103.748519, book: 'https://wa.me/6589214221', sessions: [ { day: 'Sunday', time: '09:00 - 11:00', level: 'Essentials' } ] },
     { venueId: 'braddell-heights', venue: 'Braddell Heights CC', area: 'Serangoon', region: 'Central', addr: '50 Serangoon Avenue 2, S556129', mrt: 'Serangoon', lat: 1.35169, lng: 103.870409, book: 'https://wa.me/6589214221', sessions: [ { day: 'Monday', time: '15:30 - 17:30', level: 'Essentials' }, { day: 'Tuesday', time: '15:30 - 17:30', level: 'Essentials' } ] }
   ];
 

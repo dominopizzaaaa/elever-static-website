@@ -10,6 +10,7 @@ const root = path.resolve(__dirname, '..');
 const context = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, 'assets/js/data.js'), 'utf8'), context);
 const classes = context.window.ELEVER_DATA.classes;
+const coaches = context.window.ELEVER_DATA.coaches;
 
 function sessionsFor(venueId) {
   const venue = classes.find(item => item.venueId === venueId);
@@ -35,6 +36,41 @@ test('Expo adds Sunday 15:00-17:00 Emergence without replacing existing sessions
   ]);
 });
 
+test('Uzair follows Shawn Wong and is consistently titled Senior Coach', () => {
+  const team = Array.from(coaches.filter(coach => coach.group === 'team'), coach => coach.slug);
+  const shawnIndex = team.indexOf('shawn-wong');
+  assert.ok(shawnIndex >= 0, 'Shawn Wong must be present');
+  assert.equal(team[shawnIndex + 1], 'uzair');
+  const uzair = coaches.find(coach => coach.slug === 'uzair');
+  assert.equal(uzair.role, 'Senior Coach');
+  assert.match(uzair.shortBio, /^Uzair is a Senior Coach\b/);
+  assert.match(uzair.bio[0], /^Uzair is a Senior Coach\b/);
+  assert.doesNotMatch([uzair.role, uzair.shortBio, ...uzair.bio].join(' '), /Development Coach/);
+});
+
+test('Aljunied stadium and Novena include the requested Adults classes', () => {
+  assert.deepEqual(sessionsFor('sbstadium'), [
+    { day: 'Monday', time: '20:00 - 22:00', level: 'Adults' },
+    { day: 'Saturday', time: '14:00 - 16:00', level: 'Adults' },
+    { day: 'Saturday', time: '16:00 - 18:00', level: 'Essentials' },
+    { day: 'Sunday', time: '09:00 - 11:00', level: 'Essentials' },
+    { day: 'Sunday', time: '11:00 - 13:00', level: 'Essentials' }
+  ]);
+  assert.deepEqual(sessionsFor('scgs'), [
+    { day: 'Tuesday', time: '20:00 - 22:00', level: 'Adults' },
+    { day: 'Sunday', time: '15:00 - 17:00', level: 'Essentials' }
+  ]);
+});
+
+test('Choa Chu Kang is completely removed from the class schedule', () => {
+  assert.equal(classes.length, 8);
+  assert.ok(!classes.some(venue =>
+    venue.venueId === 'choa-chu-kang-sport-hall' ||
+    venue.venue === 'Choa Chu Kang Sport Hall' ||
+    venue.area === 'Choa Chu Kang'
+  ));
+});
+
 test('About removes the services section while retaining coaches and the footer', () => {
   const html = fs.readFileSync(path.join(root, 'about.html'), 'utf8');
   assert.doesNotMatch(html, /Our Services|id="ourservices"|id="pillarsGrid"/);
@@ -43,7 +79,9 @@ test('About removes the services section while retaining coaches and the footer'
   }
 });
 
-test('Classes requests the updated schedule data cache version', () => {
-  const html = fs.readFileSync(path.join(root, 'classes.html'), 'utf8');
-  assert.match(html, /<script src="assets\/js\/data\.js\?v=78"><\/script>/);
+test('About and Classes request the updated shared data cache version', () => {
+  for (const page of ['about.html', 'classes.html']) {
+    const html = fs.readFileSync(path.join(root, page), 'utf8');
+    assert.match(html, /<script src="assets\/js\/data\.js\?v=79"><\/script>/);
+  }
 });
