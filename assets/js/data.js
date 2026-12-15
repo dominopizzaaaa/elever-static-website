@@ -344,19 +344,7 @@
   var CAMP_THUMB_BASE = 'assets/img/camps/thumb/';
 
   var CAMPS = {
-    upcoming: [
-      {
-        title: '2026 September Holidays Exploration Camp',
-        dates: '7 – 11 September 2026',
-        venues: ['Aljunied', 'Novena', 'Sengkang', 'Serangoon'],
-        ratio: '6 students : 1 coach',
-        pricing: [
-          { label: 'Standard Pricing', note: 'until 31 Aug', price: 'S$228', over: true },
-          { label: 'Closing Pricing', note: 'until 6 Sep', price: 'S$248' }
-        ],
-        signup: 'https://www.eleverbadminton.com/hec202609'
-      }
-    ],
+    upcoming: [],
 
     /* One rolling gallery of past camps rather than one per occasion — the
        camps run to the same shape every holiday, so they read as a single
