@@ -79,9 +79,33 @@ test('About removes the services section while retaining coaches and the footer'
   }
 });
 
-test('About and Classes request the updated shared data cache version', () => {
-  for (const page of ['about.html', 'classes.html']) {
-    const html = fs.readFileSync(path.join(root, page), 'utf8');
-    assert.match(html, /<script src="assets\/js\/data\.js\?v=79"><\/script>/);
+test('About roster hides Robin, Ryan and Jaden while adding Estelle and Joel', () => {
+  const visibleTeam = Array.from(coaches.filter(coach => coach.group === 'team'), coach => coach.slug);
+  for (const hiddenCoach of ['robin-chio', 'ryan-lim', 'jaden-chiang']) {
+    assert.ok(!visibleTeam.includes(hiddenCoach), hiddenCoach + ' should stay off the About page');
   }
+  for (const addedCoach of ['estelle-ng', 'joel-koh']) {
+    assert.ok(visibleTeam.includes(addedCoach), addedCoach + ' should be visible on the About page');
+  }
+
+  const estelle = coaches.find(coach => coach.slug === 'estelle-ng');
+  assert.equal(estelle.role, 'Development Coach');
+  assert.equal(estelle.photo, 'assets/img/coaches/estelle-ng.png');
+  assert.match(estelle.shortBio, /^Estelle is a Development Coach\b/);
+
+  const joel = coaches.find(coach => coach.slug === 'joel-koh');
+  assert.equal(joel.role, 'Specialist Coach');
+  assert.equal(joel.photo, 'assets/img/coaches/joel-koh.png');
+  assert.ok(Array.isArray(joel.achievements) && joel.achievements.length === 4);
+});
+
+test('About requests the refreshed coach assets', () => {
+  const html = fs.readFileSync(path.join(root, 'about.html'), 'utf8');
+  assert.match(html, /<script src="assets\/js\/data\.js\?v=80"><\/script>/);
+  assert.match(html, /<script src="assets\/js\/pages\.js\?v=81"><\/script>/);
+});
+
+test('Classes keeps the current shared data cache version', () => {
+  const html = fs.readFileSync(path.join(root, 'classes.html'), 'utf8');
+  assert.match(html, /<script src="assets\/js\/data\.js\?v=79"><\/script>/);
 });

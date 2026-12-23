@@ -1238,7 +1238,7 @@
     }
 
     if (founders) founders.innerHTML = D.coaches.filter(function (c) { return c.group === 'founder'; }).map(card).join('');
-    if (team) team.innerHTML = D.coaches.filter(function (c) { return c.group !== 'founder'; }).map(card).join('');
+    if (team) team.innerHTML = D.coaches.filter(function (c) { return c.group === 'team'; }).map(card).join('');
 
     initCoachDetail([founders, team], D.coaches);
 

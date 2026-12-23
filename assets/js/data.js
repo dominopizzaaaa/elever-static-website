@@ -204,6 +204,32 @@
       achievements: ['Former Singapore National player', 'SEA Games 2023 representative', 'Uber Cup 2024 representative', 'World Junior Championship 2022 and 2023 representative']
     },
     {
+      slug: 'estelle-ng', name: 'Estelle Ng', photo: 'assets/img/coaches/estelle-ng.png',
+      role: 'Development Coach', cert: '', group: 'team',
+      certifications: [],
+      coaching: [], languages: [],
+      shortBio: 'Estelle is a Development Coach at Élever Badminton, bringing competitive playing experience and a passion for player development to the academy.',
+      bio: [
+        'Estelle is a Development Coach at Élever Badminton, bringing competitive playing experience and a passion for player development to the academy.',
+        'Having represented Temasek Polytechnic as team captain, Estelle developed her leadership skills both on and off the court, guiding her team to a second-place finish at the 2023/2024 Polytechnic-ITE (POL-ITE) Games. She continued her competitive journey with the Singapore Institute of Management (SIM), achieving a second-place finish at the 2026 Singapore University Games (SUniG).',
+        'Coaching since 2024, Estelle draws on her experiences as a competitive player and team leader to help students build strong foundations, develop confidence and grow their appreciation for the sport. Her experience in balancing competitive badminton with her studies brings a relatable perspective to the development of young athletes.'
+      ]
+    },
+    {
+      slug: 'joel-koh', name: 'Joel Koh', photo: 'assets/img/coaches/joel-koh.png',
+      role: 'Specialist Coach', cert: '', group: 'team',
+      certifications: [],
+      coaching: [], languages: [],
+      shortBio: "Joel is a Specialist Coach at Élever Badminton, bringing first-hand experience from Singapore's National Team and years of competing on the international stage.",
+      bio: [
+        "Joel is a Specialist Coach at Élever Badminton, bringing first-hand experience from Singapore's National Team and years of competing on the international stage.",
+        "Specialising in men's singles, Joel has represented Singapore at numerous prestigious competitions, including the Youth Olympic Games, Thomas Cup and multiple editions of the SEA Games. A four-time SEA Games bronze medallist, he was also part of the team that secured Singapore's historic bronze medal at the 2022 Badminton Asia Team Championships.",
+        'Having recently transitioned from his national team career into coaching, Joel brings a contemporary understanding of high-performance badminton to the academy. Drawing on his experience as an international athlete, he aims to help players refine their technical execution, develop greater tactical awareness and better understand the demands of competitive badminton.',
+        'Aligned with Élever Badminton’s philosophy of purposeful progression, Joel brings a valuable perspective to player development, bridging the gap between training and competitive performance.'
+      ],
+      achievements: ['Former Singapore National Team Athlete', 'Four-time SEA Games Bronze Medallist', 'Bronze Medallist at the 2022 Badminton Asia Team Championships', 'Represented Singapore at the 2018 Youth Olympic Games']
+    },
+    {
       slug: 'thong-kin-yu', name: 'Thong Kin Yu', photo: 'assets/img/coaches/thong-kin-yu.jpg',
       role: 'Development Coach', cert: '', group: 'team',
       certifications: [],
@@ -219,7 +245,7 @@
     },
     {
       slug: 'robin-chio', name: 'Robin Chio', photo: 'assets/img/coaches/robin-chio.jpg',
-      role: 'Development Coach', cert: '', group: 'team',
+      role: 'Development Coach', cert: '', group: 'hidden',
       certifications: [],
       coaching: ['Exploration', 'Essentials'], languages: ['English'],
       bio: ['To be added'],
@@ -228,7 +254,7 @@
     },
     {
       slug: 'ryan-lim', name: 'Ryan Lim', photo: 'assets/img/coaches/ryan-lim.jpg',
-      role: 'Assistant Coach', cert: '', group: 'team',
+      role: 'Assistant Coach', cert: '', group: 'hidden',
       certifications: [],
       coaching: ['Exploration'], languages: ['English'],
       shortBio: 'Ryan is an Assistant Coach at Élever Badminton, guided by a simple belief: no two students learn the same way.',
@@ -242,7 +268,7 @@
     },
     {
       slug: 'jaden-chiang', name: 'Jaden Chiang', photo: 'assets/img/coaches/jaden-chiang.jpg',
-      role: 'Assistant Coach', cert: '', group: 'team',
+      role: 'Assistant Coach', cert: '', group: 'hidden',
       certifications: [],
       coaching: ['Exploration'], languages: ['English', 'Mandarin'],
       shortBio: 'Jaden is an Assistant Coach at Élever Badminton, bringing over seven years of playing experience and an active competitor still climbing the ranks of Singapore’s tertiary badminton scene.',
