@@ -106,18 +106,18 @@
       achievements: ['Over 25 years of coaching experience', "Led Singapore Chinese Girls' School to multiple National School Games titles", 'Coached at Rosyth, Montfort Secondary, and Presbyterian High']
     },
     {
-      slug: 'uzair', name: 'Uzair', photo: 'assets/img/coaches/uzair.jpg',
-      role: 'Senior Coach', cert: 'BWF Level 1', group: 'team',
-      certifications: [{ name: 'BWF Level 1', href: 'https://development.bwfbadminton.com/coaches/level-1' }],
-      coaching: ['Exploration', 'Essentials'], languages: ['English', 'Malay'],
-      shortBio: 'Uzair is a Senior Coach at Élever Badminton, bringing over 20 years of coaching experience as a BWF Level 1 Certified Coach.',
+      slug: 'joel-koh', name: 'Joel Koh', photo: 'assets/img/coaches/joel-koh.png',
+      role: 'Specialist Coach', cert: '', group: 'team',
+      certifications: [],
+      coaching: [], languages: [],
+      shortBio: "Joel is a Specialist Coach at Élever Badminton, bringing first-hand experience from Singapore's National Team and years of competing on the international stage.",
       bio: [
-        'Uzair is a Senior Coach at Élever Badminton, bringing over 20 years of coaching experience as a BWF Level 1 Certified Coach.',
-        'A competitive player for more than 15 years, Uzair is a champion and podium finisher in multiple local tournaments, and has competed internationally at the Morning Cup in Taiwan, in Newcastle, Australia and across Malaysia. Over the past two decades, he has worked extensively with adult recreational and competitive players - giving him a deep understanding of how grown-up learners improve fast.',
-        'Uzair’s coaching philosophy is simple: train with purpose, not repetition. Application-based and results-oriented, he focuses on practical improvements that players can feel in their very next match - building smarter players through tactical awareness, mental resilience, and efficient movement, with a constant eye on sustainable progress and injury prevention. Patient, approachable, and relatable, he is known for explaining the why behind every drill, encouraging players to think and decide for themselves on court.',
-        'To his students, Uzair is more than a coach - he is a mentor both on and off the court. Sharing Élever Badminton’s belief that quality coaching is for every player, whatever their age or stage, he is dedicated to helping adults improve with confidence and rediscover the joy of the game.'
+        "Joel is a Specialist Coach at Élever Badminton, bringing first-hand experience from Singapore's National Team and years of competing on the international stage.",
+        "Specialising in men's singles, Joel has represented Singapore at numerous prestigious competitions, including the Youth Olympic Games, Thomas Cup and multiple editions of the SEA Games. A four-time SEA Games bronze medallist, he was also part of the team that secured Singapore's historic bronze medal at the 2022 Badminton Asia Team Championships.",
+        'Having recently transitioned from his national team career into coaching, Joel brings a contemporary understanding of high-performance badminton to the academy. Drawing on his experience as an international athlete, he aims to help players refine their technical execution, develop greater tactical awareness and better understand the demands of competitive badminton.',
+        'Aligned with Élever Badminton’s philosophy of purposeful progression, Joel brings a valuable perspective to player development, bridging the gap between training and competitive performance.'
       ],
-      achievements: ['Over 20 years of coaching experience', 'More than 15 years as a competitive player', 'Champion and podium finisher in multiple local tournaments', 'International competition experience in Taiwan, Australia, and Malaysia']
+      achievements: ['Former Singapore National Team Athlete', 'Four-time SEA Games Bronze Medallist', 'Bronze Medallist at the 2022 Badminton Asia Team Championships', 'Represented Singapore at the 2018 Youth Olympic Games']
     },
     {
       slug: 'torance-jng', name: 'Torance Jng', photo: 'assets/img/coaches/torance-jng.jpg',
@@ -190,6 +190,20 @@
       achievements: ['Five years of coaching experience across schools, academies, and clubs', 'Prepared school teams for the National School Games', 'Trained national deaf players with the Singapore Deaf Sports Association for the 2022 ASEAN Games']
     },
     {
+      slug: 'uzair', name: 'Uzair', photo: 'assets/img/coaches/uzair.jpg',
+      role: 'Senior Coach', cert: 'BWF Level 1', group: 'team',
+      certifications: [{ name: 'BWF Level 1', href: 'https://development.bwfbadminton.com/coaches/level-1' }],
+      coaching: ['Exploration', 'Essentials'], languages: ['English', 'Malay'],
+      shortBio: 'Uzair is a Senior Coach at Élever Badminton, bringing over 20 years of coaching experience as a BWF Level 1 Certified Coach.',
+      bio: [
+        'Uzair is a Senior Coach at Élever Badminton, bringing over 20 years of coaching experience as a BWF Level 1 Certified Coach.',
+        'A competitive player for more than 15 years, Uzair is a champion and podium finisher in multiple local tournaments, and has competed internationally at the Morning Cup in Taiwan, in Newcastle, Australia and across Malaysia. Over the past two decades, he has worked extensively with adult recreational and competitive players - giving him a deep understanding of how grown-up learners improve fast.',
+        'Uzair’s coaching philosophy is simple: train with purpose, not repetition. Application-based and results-oriented, he focuses on practical improvements that players can feel in their very next match - building smarter players through tactical awareness, mental resilience, and efficient movement, with a constant eye on sustainable progress and injury prevention. Patient, approachable, and relatable, he is known for explaining the why behind every drill, encouraging players to think and decide for themselves on court.',
+        'To his students, Uzair is more than a coach - he is a mentor both on and off the court. Sharing Élever Badminton’s belief that quality coaching is for every player, whatever their age or stage, he is dedicated to helping adults improve with confidence and rediscover the joy of the game.'
+      ],
+      achievements: ['Over 20 years of coaching experience', 'More than 15 years as a competitive player', 'Champion and podium finisher in multiple local tournaments', 'International competition experience in Taiwan, Australia, and Malaysia']
+    },
+    {
       slug: 'elsa-lai', name: 'Elsa Lai', photo: 'assets/img/coaches/elsa-lai.jpg',
       role: 'Development Coach', cert: '', group: 'team',
       certifications: [],
@@ -214,20 +228,6 @@
         'Having represented Temasek Polytechnic as team captain, Estelle developed her leadership skills both on and off the court, guiding her team to a second-place finish at the 2023/2024 Polytechnic-ITE (POL-ITE) Games. She continued her competitive journey with the Singapore Institute of Management (SIM), achieving a second-place finish at the 2026 Singapore University Games (SUniG).',
         'Coaching since 2024, Estelle draws on her experiences as a competitive player and team leader to help students build strong foundations, develop confidence and grow their appreciation for the sport. Her experience in balancing competitive badminton with her studies brings a relatable perspective to the development of young athletes.'
       ]
-    },
-    {
-      slug: 'joel-koh', name: 'Joel Koh', photo: 'assets/img/coaches/joel-koh.png',
-      role: 'Specialist Coach', cert: '', group: 'team',
-      certifications: [],
-      coaching: [], languages: [],
-      shortBio: "Joel is a Specialist Coach at Élever Badminton, bringing first-hand experience from Singapore's National Team and years of competing on the international stage.",
-      bio: [
-        "Joel is a Specialist Coach at Élever Badminton, bringing first-hand experience from Singapore's National Team and years of competing on the international stage.",
-        "Specialising in men's singles, Joel has represented Singapore at numerous prestigious competitions, including the Youth Olympic Games, Thomas Cup and multiple editions of the SEA Games. A four-time SEA Games bronze medallist, he was also part of the team that secured Singapore's historic bronze medal at the 2022 Badminton Asia Team Championships.",
-        'Having recently transitioned from his national team career into coaching, Joel brings a contemporary understanding of high-performance badminton to the academy. Drawing on his experience as an international athlete, he aims to help players refine their technical execution, develop greater tactical awareness and better understand the demands of competitive badminton.',
-        'Aligned with Élever Badminton’s philosophy of purposeful progression, Joel brings a valuable perspective to player development, bridging the gap between training and competitive performance.'
-      ],
-      achievements: ['Former Singapore National Team Athlete', 'Four-time SEA Games Bronze Medallist', 'Bronze Medallist at the 2022 Badminton Asia Team Championships', 'Represented Singapore at the 2018 Youth Olympic Games']
     },
     {
       slug: 'thong-kin-yu', name: 'Thong Kin Yu', photo: 'assets/img/coaches/thong-kin-yu.jpg',

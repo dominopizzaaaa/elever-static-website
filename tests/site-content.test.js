@@ -36,11 +36,22 @@ test('Expo adds Sunday 15:00-17:00 Emergence without replacing existing sessions
   ]);
 });
 
-test('Uzair follows Shawn Wong and is consistently titled Senior Coach', () => {
+test('Visible team roster follows the Google Docs coach order and keeps Uzair as Senior Coach', () => {
   const team = Array.from(coaches.filter(coach => coach.group === 'team'), coach => coach.slug);
-  const shawnIndex = team.indexOf('shawn-wong');
-  assert.ok(shawnIndex >= 0, 'Shawn Wong must be present');
-  assert.equal(team[shawnIndex + 1], 'uzair');
+  assert.deepEqual(team.slice(0, 12), [
+    'ong-keng-yang',
+    'shawn-wong',
+    'joel-koh',
+    'torance-jng',
+    'lim-su-qi',
+    'grace-tan',
+    'hassan',
+    'jaren-ong',
+    'uzair',
+    'elsa-lai',
+    'estelle-ng',
+    'thong-kin-yu'
+  ]);
   const uzair = coaches.find(coach => coach.slug === 'uzair');
   assert.equal(uzair.role, 'Senior Coach');
   assert.match(uzair.shortBio, /^Uzair is a Senior Coach\b/);
@@ -101,7 +112,7 @@ test('About roster hides Robin, Ryan and Jaden while adding Estelle and Joel', (
 
 test('About requests the refreshed coach assets', () => {
   const html = fs.readFileSync(path.join(root, 'about.html'), 'utf8');
-  assert.match(html, /<script src="assets\/js\/data\.js\?v=80"><\/script>/);
+  assert.match(html, /<script src="assets\/js\/data\.js\?v=81"><\/script>/);
   assert.match(html, /<script src="assets\/js\/pages\.js\?v=81"><\/script>/);
 });
 
