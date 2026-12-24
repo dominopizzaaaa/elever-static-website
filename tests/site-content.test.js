@@ -41,13 +41,13 @@ test('Visible team roster follows the Google Docs coach order and keeps Uzair as
   assert.deepEqual(team.slice(0, 12), [
     'ong-keng-yang',
     'shawn-wong',
+    'uzair',
     'joel-koh',
     'torance-jng',
     'lim-su-qi',
     'grace-tan',
     'hassan',
     'jaren-ong',
-    'uzair',
     'elsa-lai',
     'estelle-ng',
     'thong-kin-yu'
@@ -112,7 +112,7 @@ test('About roster hides Robin, Ryan and Jaden while adding Estelle and Joel', (
 
 test('About requests the refreshed coach assets', () => {
   const html = fs.readFileSync(path.join(root, 'about.html'), 'utf8');
-  assert.match(html, /<script src="assets\/js\/data\.js\?v=81"><\/script>/);
+  assert.match(html, /<script src="assets\/js\/data\.js\?v=82"><\/script>/);
   assert.match(html, /<script src="assets\/js\/pages\.js\?v=81"><\/script>/);
 });
 

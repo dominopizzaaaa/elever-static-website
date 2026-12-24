@@ -106,6 +106,20 @@
       achievements: ['Over 25 years of coaching experience', "Led Singapore Chinese Girls' School to multiple National School Games titles", 'Coached at Rosyth, Montfort Secondary, and Presbyterian High']
     },
     {
+      slug: 'uzair', name: 'Uzair', photo: 'assets/img/coaches/uzair.jpg',
+      role: 'Senior Coach', cert: 'BWF Level 1', group: 'team',
+      certifications: [{ name: 'BWF Level 1', href: 'https://development.bwfbadminton.com/coaches/level-1' }],
+      coaching: ['Exploration', 'Essentials'], languages: ['English', 'Malay'],
+      shortBio: 'Uzair is a Senior Coach at Élever Badminton, bringing over 20 years of coaching experience as a BWF Level 1 Certified Coach.',
+      bio: [
+        'Uzair is a Senior Coach at Élever Badminton, bringing over 20 years of coaching experience as a BWF Level 1 Certified Coach.',
+        'A competitive player for more than 15 years, Uzair is a champion and podium finisher in multiple local tournaments, and has competed internationally at the Morning Cup in Taiwan, in Newcastle, Australia and across Malaysia. Over the past two decades, he has worked extensively with adult recreational and competitive players - giving him a deep understanding of how grown-up learners improve fast.',
+        'Uzair’s coaching philosophy is simple: train with purpose, not repetition. Application-based and results-oriented, he focuses on practical improvements that players can feel in their very next match - building smarter players through tactical awareness, mental resilience, and efficient movement, with a constant eye on sustainable progress and injury prevention. Patient, approachable, and relatable, he is known for explaining the why behind every drill, encouraging players to think and decide for themselves on court.',
+        'To his students, Uzair is more than a coach - he is a mentor both on and off the court. Sharing Élever Badminton’s belief that quality coaching is for every player, whatever their age or stage, he is dedicated to helping adults improve with confidence and rediscover the joy of the game.'
+      ],
+      achievements: ['Over 20 years of coaching experience', 'More than 15 years as a competitive player', 'Champion and podium finisher in multiple local tournaments', 'International competition experience in Taiwan, Australia, and Malaysia']
+    },
+    {
       slug: 'joel-koh', name: 'Joel Koh', photo: 'assets/img/coaches/joel-koh.png',
       role: 'Specialist Coach', cert: '', group: 'team',
       certifications: [],
@@ -188,20 +202,6 @@
         'One piece of feedback that he gets is that he shows visible improvement in every student he teaches. Deeply aligned with Élever Badminton’s mission of holistic development, he is committed to refining raw talent into confident, capable players who love the game.'
       ],
       achievements: ['Five years of coaching experience across schools, academies, and clubs', 'Prepared school teams for the National School Games', 'Trained national deaf players with the Singapore Deaf Sports Association for the 2022 ASEAN Games']
-    },
-    {
-      slug: 'uzair', name: 'Uzair', photo: 'assets/img/coaches/uzair.jpg',
-      role: 'Senior Coach', cert: 'BWF Level 1', group: 'team',
-      certifications: [{ name: 'BWF Level 1', href: 'https://development.bwfbadminton.com/coaches/level-1' }],
-      coaching: ['Exploration', 'Essentials'], languages: ['English', 'Malay'],
-      shortBio: 'Uzair is a Senior Coach at Élever Badminton, bringing over 20 years of coaching experience as a BWF Level 1 Certified Coach.',
-      bio: [
-        'Uzair is a Senior Coach at Élever Badminton, bringing over 20 years of coaching experience as a BWF Level 1 Certified Coach.',
-        'A competitive player for more than 15 years, Uzair is a champion and podium finisher in multiple local tournaments, and has competed internationally at the Morning Cup in Taiwan, in Newcastle, Australia and across Malaysia. Over the past two decades, he has worked extensively with adult recreational and competitive players - giving him a deep understanding of how grown-up learners improve fast.',
-        'Uzair’s coaching philosophy is simple: train with purpose, not repetition. Application-based and results-oriented, he focuses on practical improvements that players can feel in their very next match - building smarter players through tactical awareness, mental resilience, and efficient movement, with a constant eye on sustainable progress and injury prevention. Patient, approachable, and relatable, he is known for explaining the why behind every drill, encouraging players to think and decide for themselves on court.',
-        'To his students, Uzair is more than a coach - he is a mentor both on and off the court. Sharing Élever Badminton’s belief that quality coaching is for every player, whatever their age or stage, he is dedicated to helping adults improve with confidence and rediscover the joy of the game.'
-      ],
-      achievements: ['Over 20 years of coaching experience', 'More than 15 years as a competitive player', 'Champion and podium finisher in multiple local tournaments', 'International competition experience in Taiwan, Australia, and Malaysia']
     },
     {
       slug: 'elsa-lai', name: 'Elsa Lai', photo: 'assets/img/coaches/elsa-lai.jpg',
